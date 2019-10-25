@@ -1,5 +1,3 @@
-# FAQ
-
 ## How does w1thermsensor work?
 
 The w1thermsensor Python package works by evaluating the 
