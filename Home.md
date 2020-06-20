@@ -2,7 +2,7 @@
 
 The w1thermsensor Python package works by evaluating the 
 output from the w1_therm Linux kernel module. 
-This is output is a text file containing the configuration
+This output is a text file containing the configuration
 and measured temperature from the sensor.
 
 More information can be found in the kernel module doc: 
